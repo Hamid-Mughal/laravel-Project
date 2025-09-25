@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background: rgba(0, 0, 0, 0.7) !important;
+    border: 1px solid white !important;
+    color: white !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 70%;
+}
+
+nav span {
+    font-size: 25px;
+}
+/* nav icon hover  effect  */
+.custom-navicon:hover {
+    color: orange !important;
+}
+/* bottom footer  hover effect  */
+.custom-button:hover {
+    color: orange !important;
+}
+
+/* General Reset */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+header {
+    opacity: 70% !important;
+}
+
+nav span {
+    font-size: 25px;
+}
+/* Hero Section */
+.custom-bg {
+    color: white;
+    padding: 10px;
+}
+
+.custom-bg span {
+    font-size: 50px;
+    font-weight: bolder;
+}
+.custom-bg i {
+    margin-left: 100px;
+    letter-spacing: 10px;
+}
+.cusotm-p {
+    font-size: 20px;
+    line-height: 2.5;
+}
+
+
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+.menu-item {
+    background: none;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(255, 255, 255, 0.1);
+    transition: transform 0.2s;
+    opacity: 70%;
+}
+.menu-item:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* Invite Banner */
+.invite-banner {
+    margin: 1rem auto;
+    padding: 1rem;
+    text-align: center;
+    background: none;
+    border-radius: 10px;
+    border: 1px solid white;
+    color: white;
+}
+.invite-banner img {
+    width: 40px;
+    margin-bottom: 0.5rem;
+}
+/* side bar  */
+.-wrapper .metismenu ul {
+}
+
+/* My Tab  */
+
+#myTab {
+    min-height: 100vh;
+}
+
+#myTab h6,
+#myTab p {
+    color: #ddd;
+}
+
+#myTab .text-warning {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#myTab .list-group-item {
+    border-radius: 0 !important;
+    padding: 1rem;
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    background: rgba(0, 0, 0, 0.7) !important;
+    border: 1px solid white !important;
+    color: white !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 70%;
+}
+
+/* Footer links */
+footer a {
+    color: white;
+    flex: 1;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Custom button text */
+.custom-button {
+    color: white;
+}
+
+/* Remove Bootstrap button outline */
+footer .btn {
+    outline: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+/* footer :active  */
+footer .custom-button.active,
+footer .custom-button:active,
+footer .custom-button:focus,
+footer .custom-button:hover {
+    color: #ffffff !important; 
+    text-decoration: none;
+    background: rgb(255 255 255 / 15%) !important; 
+    border-radius: 2px; 
+}
+
+/* hover i  */
+footer .custom-button.active i,
+footer .custom-button:active i,
+footer .custom-button:focus i,
+footer .custom-button:hover i {
+    color: orange !important; 
+}
+
+
+
+/* Sidebar Base */
+.customizer-sidebar {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 230px;
+    height: 100vh;
+    background: #222;
+    color: #fff;
+    transition: right 0.3s ease-in-out;
+    z-index: 1050;
+    overflow-y: auto;
+}
+
+
+/* When Active */
+.customizer-sidebar.active {
+    right: 0; 
+}
+
+/* Sidebar Header */
+.customizer-sidebar h6 {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Settings Button */
+
+#settingsToggle {
+  font-size: 20px;
+  position: fixed;
+  top: 270px;
+  right: 0;
+  z-index: 1100;
+  background: rgb(255 255 255 / 15%);
+  box-shadow: 0 .3rem .6rem rgba(0, 0, 0, .13);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  cursor: pointer
+  }
+#settingTogler {
+    animation: rotate 3s linear infinite;
+}
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Close Button */
+#closeCustomizer {
+    font-size: 14px;
+    padding: 3px 8px;
+    outline: 0 !important;
+    border: 0 !important;
+    background-color: transparent !important;
+    
+}
+
+/* Theme Boxes */
+
+.theme-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 0.2s;
+}
+
+.theme-box:hover {
+    transform: scale(1.1);
+    border: 2px solid #fff;
+}
+
+/* Theme Backgrounds */
+body.bg-theme1 {
+    background-image: url("../images/bg-themes/1.png");
+}
+body.bg-theme2 {
+    background-image: url("../images/bg-themes/2.png");
+}
+body.bg-theme3 {
+    background-image: url("../images/bg-themes/3.png");
+}
+body.bg-theme4 {
+    background-image: url("../images/bg-themes/4.png");
+}
+body.bg-theme5 {
+    background-image: url("../images/bg-themes/5.png");
+}
+body.bg-theme6 {
+    background-image: url("../images/bg-themes/6.png");
+}
+body.bg-theme7 {
+    background-image: linear-gradient(45deg, #0c675e, #069e90);
+}
+body.bg-theme8 {
+    background-image: linear-gradient(45deg, rgb(0, 242, 96), rgb(5, 117, 230));
+}
+body.bg-theme9 {
+    background-image: linear-gradient(45deg, #29323c, #485563);
+}
+body.bg-theme10 {
+    background-image: linear-gradient(45deg, #795548, #945c48);
+}
+body.bg-theme11 {
+    background-image: linear-gradient(45deg, #1565c0, #1e88e5);
+}
+body.bg-theme12 {
+    background-image: linear-gradient(45deg, #65379b, #886aea);
+}
+
+/* Apply to all themes */
+body.bg-theme {
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background 0.3s ease-in-out;
+}
+.vip-card {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    opacity: 70%;
+}
+
+
+/* Currency Badge */
+.currency-pill {
+    display: inline-block;
+    background: transparent;
+    color: white;
+    padding: 6px 12px;
+    margin-top: 6px;
+    border-radius: 999px;
+    font-weight: 600;
+    opacity: 70%;
+}
+.profit-table {
+    background: transparent !important;
+}
+
+.profit-table th,
+.profit-table td {
+    background: none;
+    color: #fff;
+    border: 1px solid #fff;
+    text-align: center;
+    opacity: 70%;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    background-color: transparent;
+}
+
+@media (max-width: 768px) {
+    .profit-table th,
+    .profit-table td {
+        padding: 4px 2px;
+        font-size: 10px;
+    }
+    .profit-card {
+        margin: 5px;
+    }
+}
+@media (max-width: 576px) {
+    .mx-sm-custom {
+        margin-left: 0px !important;
+        margin-right: 0px !important;
+    }
+}
+.profit-card {
+    box-shadow: 0 0 10px 10px rgba(255, 255, 255, 0.7);
+    opacity: 70%;
+}
+
+.vip-info-card {
+    border: 1px dashed white;
+    padding: 10px;
+    border-radius: 10px;
+    opacity: 70%;
+}
+/* login  */
+body {
+    background: none; 
+}
+.custom-card {
+    background: rgba(0, 0, 0, 0.2) !important;
+}
+.card {
+    background: rgba(0, 0, 0, 0.2) !important;
+    border: 1px solid white !important;
+    color: white !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.card h3,
+.card p,
+.card label,
+.card a {
+    color: white !important;
+}
+.form-control {
+    background: transparent !important;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: white !important;
+}
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+.social-btn {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+.social-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+.btn-light {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: 1px solid white !important;
+    color: white !important;
+}
+.btn-light:hover {
+    background: rgba(255, 255, 255, 0.4) !important;
+}
+.login-separater span {
+    background: transparent;
+    color: white;
+    font-weight: bold;
+}
+.form-check-label {
+    color: white !important;
+}
+.input-group-text {
+    cursor: pointer;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: transparent;
+}
+   
+
